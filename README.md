@@ -1,5 +1,7 @@
 # 历史对话搜索 (History search)
 
+English | [中文](README.zh.md)
+
 A DSH sidebar plugin for fast keyword search across historical conversations, with jump-to-hit highlighting and a current-conversation search bar.
 
 **官网 / Website:** <https://justsosoG.github.io/dsh-history-search/>
@@ -53,7 +55,7 @@ Restart DeepSeek Harness, then click **History search / 历史对话搜索** in 
 
 Open **Settings → History search** to:
 
-- **Record a shortcut**: click **Record…**, press a combination (for example `Cmd+Shift+F` or `Ctrl+Alt+F`), and it is saved to `~/.dsh/cache/dsh-history-search/settings.json`. **Reset to default** restores `Cmd+F` on macOS / `Ctrl+F` elsewhere. The chosen combination is used immediately by the conversation search bar.
+- **Record a shortcut**: click **Record…**, press a combination (for example `Cmd+Shift+F` or `Ctrl+Alt+F`), and it is saved to `~/.dsh/cache/dsh-history-search/settings.json`. **Reset to default** restores `Cmd+F` on macOS / `Ctrl+F` elsewhere. The chosen combination is used immediately by the quick-search dialog.
 - **Highlight color**: pick a custom hex color with the color picker; **Use theme color** restores the host accent. The choice applies immediately to every keyword highlight (sidebar snippets, quick-search results, and in-conversation highlights).
 - **Index location**: enter an absolute path (or a path starting with `~`) and click **Apply** to move the derived index file there. **Use default** restores `~/.dsh/cache/dsh-history-search`. Settings and search history remain in the default location.
 - **Inspect the index**: the page shows the cache file's absolute path, its size, and the number of indexed sessions and messages.
