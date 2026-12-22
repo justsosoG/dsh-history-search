@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "title": "History search",
+    "description": "Adds a History search entry to the left sidebar, a magnifier search bar to the conversation header, and a Settings → History search page. Press the configurable shortcut (default Cmd+F on macOS / Ctrl+F elsewhere) to open a centered quick-search dialog that always searches all visible conversations; Enter opens the highlighted hit. Recent searches are saved locally and shown when the input is empty. The settings page records the shortcut, configures the keyword highlight color, manages search history, customizes the index directory, and shows the search index's path, size, indexed session and message counts, plus a rebuild button. Sidebar search finds keywords in user and assistant messages across visible past conversations and jumps straight to the matched message with the keyword highlighted. A local warm index makes repeated queries fast and works even when the built-in full-text index is disabled. Up to 20 conversations globally (newest first) or 200 messages in one conversation; literal phrase matching, no regex."
+  },
+  "title": "History search",
+  "subtitle": "Find keywords in past conversations",
+  "placeholder": "Type a keyword to search messages…",
+  "clear": "Clear search",
+  "searching": "Searching…",
+  "hint": "Enter a keyword to search user and assistant messages in visible conversations.",
+  "results": "{count} matching conversation(s)",
+  "empty": "No conversations contain “{query}”",
+  "more": "More matches exist — refine your keyword to narrow the results.",
+  "error": "Search failed: {message}",
+  "open": "Open conversation",
+  "untitled": "Untitled conversation",
+  "justNow": "just now",
+  "minutesAgo": "{count}m ago",
+  "hoursAgo": "{count}h ago",
+  "daysAgo": "{count}d ago"
+}
