@@ -2,6 +2,8 @@
 
 A DSH sidebar plugin for fast keyword search across historical conversations, with jump-to-hit highlighting and a current-conversation search bar.
 
+**官网 / Website:** <https://justsosoG.github.io/dsh-history-search/>
+
 ## Install
 
 The plugin works in **both Desktop and Web** profiles. `dsh.client.platform: "web"` means the Client half runs inside DSH's Web GUI shell — the same shell the Desktop app embeds — not that it is browser-only.
