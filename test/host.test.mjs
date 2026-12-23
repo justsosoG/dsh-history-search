@@ -25,6 +25,7 @@ function setup(provider) {
     },
     inject(names, callback) {
       assert.ok(names.includes('connection'))
+      assert.ok(names.includes('webServer'))
       callback({
         connection: {
           rpc: {
@@ -34,6 +35,7 @@ function setup(provider) {
             },
           },
         },
+        webServer: {},
       })
     },
   }

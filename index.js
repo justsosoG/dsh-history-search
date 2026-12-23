@@ -30,7 +30,9 @@ export function apply(ctx) {
     if (dir !== null && dir !== index.cacheDir) await index.setCacheDir(dir)
   }).catch(() => {})
 
-  ctx.inject(['connection'], (scope) => {
+  // Wait for webServer too: on cold start `connection` can appear before it,
+  // and rpc.handle() needs `owner.get('webServer')` to register the route.
+  ctx.inject(['connection', 'webServer'], (scope) => {
     scope.connection.rpc.handle(CHANNEL, async (method, payload, signal, peer) => {
       if (!peer || peer.principal.kind !== 'owner') {
         return failure('history-search/forbidden', 'History search requires owner access.')
