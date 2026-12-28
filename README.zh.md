@@ -4,7 +4,7 @@
 
 一个用于 DeepSeek Harness 的侧边栏插件：按关键词快速搜索历史对话，跳到命中消息并高亮，同时提供会话内搜索条。
 
-**官网：** <https://justsosoG.github.io/dsh-history-search/>
+**官网：** <https://justsosoG.github.io/dsh-history-search/> · **npm：** <https://www.npmjs.com/package/dsh-history-search>
 
 ## 安装
 
@@ -13,14 +13,16 @@
 桌面端（profile 为 `desktop`）：
 
 ```sh
-npx @deepseek-ai/dsh plugin --profile desktop add github:justsosoG/dsh-history-search
+npx @deepseek-ai/dsh plugin --profile desktop add dsh-history-search
 ```
 
 Web 端（profile 为 `web`）：
 
 ```sh
-npx @deepseek-ai/dsh plugin --profile web add github:justsosoG/dsh-history-search
+npx @deepseek-ai/dsh plugin --profile web add dsh-history-search
 ```
+
+也可以直接从 GitHub 源码安装：把上面命令里的 `dsh-history-search` 换成 `github:justsosoG/dsh-history-search` 即可。
 
 重启 DeepSeek Harness 后，左侧栏出现「历史对话搜索」入口即安装成功。支持 DSH `0.3.0-rc.4`（含 `0.3.x`）以及 `0.4.0-rc.1` 或更新的 `0.4.x`；该插件已在桌面端 `desktop` profile 的 DSH `0.3.0-rc.4` 与 `0.4.0-rc.1` 上安装并实际使用过。
 

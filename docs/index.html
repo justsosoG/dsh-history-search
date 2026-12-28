@@ -275,7 +275,7 @@
     </div>
     <div class="code-box">
       <button class="btn btn-ghost btn-small copy" data-copy>复制</button>
-      <code id="cmd">npx @deepseek-ai/dsh plugin --profile desktop add github:justsosoG/dsh-history-search</code>
+      <code id="cmd">npx @deepseek-ai/dsh plugin --profile desktop add dsh-history-search</code>
     </div>
     <p class="note">重启 DeepSeek Harness 后，左侧栏出现「历史对话搜索」入口即安装成功。</p>
   </div>
@@ -346,8 +346,8 @@
   const tabs = document.querySelectorAll('.tab');
   const cmd = document.getElementById('cmd');
   const commands = {
-    desktop: 'npx @deepseek-ai/dsh plugin --profile desktop add github:justsosoG/dsh-history-search',
-    web: 'npx @deepseek-ai/dsh plugin --profile web add github:justsosoG/dsh-history-search'
+    desktop: 'npx @deepseek-ai/dsh plugin --profile desktop add dsh-history-search',
+    web: 'npx @deepseek-ai/dsh plugin --profile web add dsh-history-search'
   };
   tabs.forEach(tab => tab.addEventListener('click', () => {
     tabs.forEach(t => t.classList.remove('active'));

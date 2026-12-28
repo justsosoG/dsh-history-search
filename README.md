@@ -4,7 +4,7 @@ English | [中文](README.zh.md)
 
 A DSH sidebar plugin for fast keyword search across historical conversations, with jump-to-hit highlighting and a current-conversation search bar.
 
-**官网 / Website:** <https://justsosoG.github.io/dsh-history-search/>
+**Website:** <https://justsosoG.github.io/dsh-history-search/> · **npm:** <https://www.npmjs.com/package/dsh-history-search>
 
 ## Install
 
@@ -13,14 +13,16 @@ The plugin works in **both Desktop and Web** profiles. `dsh.client.platform: "we
 For the Desktop app (profile `desktop`):
 
 ```sh
-npx @deepseek-ai/dsh plugin --profile desktop add github:justsosoG/dsh-history-search
+npx @deepseek-ai/dsh plugin --profile desktop add dsh-history-search
 ```
 
 For the Web app (profile `web`):
 
 ```sh
-npx @deepseek-ai/dsh plugin --profile web add github:justsosoG/dsh-history-search
+npx @deepseek-ai/dsh plugin --profile web add dsh-history-search
 ```
+
+You can also install directly from GitHub source (replace `dsh-history-search` with `github:justsosoG/dsh-history-search` in the commands above).
 
 Restart DeepSeek Harness, then click **History search / 历史对话搜索** in the left sidebar. Supports DSH `0.3.0-rc.4` (including `0.3.x`) and `0.4.0-rc.1` or newer `0.4.x`. The plugin has been installed and exercised in the Desktop `desktop` profile on DSH `0.3.0-rc.4` and `0.4.0-rc.1`.
 
