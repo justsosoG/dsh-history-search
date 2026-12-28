@@ -22,7 +22,7 @@ For the Web app (profile `web`):
 npx @deepseek-ai/dsh plugin --profile web add github:justsosoG/dsh-history-search
 ```
 
-Restart DeepSeek Harness, then click **History search / 历史对话搜索** in the left sidebar. Requires DSH `0.3.0-rc.4` or newer. The plugin has been installed and exercised in the Desktop `desktop` profile on DSH `0.3.0-rc.4`.
+Restart DeepSeek Harness, then click **History search / 历史对话搜索** in the left sidebar. Supports DSH `0.3.0-rc.4` (including `0.3.x`) and `0.4.0-rc.1` or newer `0.4.x`. The plugin has been installed and exercised in the Desktop `desktop` profile on DSH `0.3.0-rc.4` and `0.4.0-rc.1`.
 
 ## Usage
 

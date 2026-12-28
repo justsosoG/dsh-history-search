@@ -22,7 +22,7 @@ Web 端（profile 为 `web`）：
 npx @deepseek-ai/dsh plugin --profile web add github:justsosoG/dsh-history-search
 ```
 
-重启 DeepSeek Harness 后，左侧栏出现「历史对话搜索」入口即安装成功。需要 DSH `0.3.0-rc.4` 或更高版本；该插件已在桌面端 `desktop` profile 的 DSH `0.3.0-rc.4` 上安装并实际使用过。
+重启 DeepSeek Harness 后，左侧栏出现「历史对话搜索」入口即安装成功。支持 DSH `0.3.0-rc.4`（含 `0.3.x`）以及 `0.4.0-rc.1` 或更新的 `0.4.x`；该插件已在桌面端 `desktop` profile 的 DSH `0.3.0-rc.4` 与 `0.4.0-rc.1` 上安装并实际使用过。
 
 ## 使用
 
