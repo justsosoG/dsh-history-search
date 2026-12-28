@@ -1,7 +1,6 @@
 {
   "name": "dsh-history-search",
   "version": "1.1.0",
-  "private": true,
   "type": "module",
   "description": "Search historical DSH conversations by keyword from a left sidebar panel.",
   "license": "MIT",
